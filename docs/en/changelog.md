@@ -6,6 +6,12 @@ lang: en
 
 # Changelog
 
+## v2.1.19a <Badge text='2026/11/22' />
+
+- Fixed light source settings not being cleared correctly when multiple camera controls are present in the same frame.
+- Fixed control characters for resetting relative text settings not being applied correctly.
+- Fixed the behavior of Gradient and Gradient Map when used from scripts.
+
 ## v2.1.19 <Badge text='2026/11/21' />
 
 - Fixed the icon display not reflecting changes to audio output made through Scene Settings in the File Output dialog.
