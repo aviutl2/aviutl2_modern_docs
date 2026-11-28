@@ -6,6 +6,14 @@ lang: en
 
 # Changelog
 
+## v2.1.20 <Badge text='2026/11/28' />
+
+- Fixed audio output settings sometimes changing when opening the File Output dialog.
+- Added adjustment of invalid color counts in color list items saved in projects and other files.
+- Fixed marked frame settings and other settings not being applied when duplicating or pasting a scene.
+- Changed scene duplication to switch to the duplicated scene.
+- Added the ability to duplicate layers.
+
 ## v2.1.19a <Badge text='2026/11/22' />
 
 - Fixed light source settings not being cleared correctly when multiple camera controls are present in the same frame.

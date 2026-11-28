@@ -95,7 +95,7 @@ The following options can be listed, separated by `"|"`.
 
 - `undefined`: Allow unspecified colors. An unspecified color is undefined (`nil`).
 - `position`: Use color positions. If this option is not used, standard positions are set.
-- `fixed`: Fix the number of colors to the number of default values.
+- `fixed`: Fix the number of colors to the maximum number.
 - `alpha`: Use alpha values. Colors include an alpha value (`0x00000000`–`0xffffffff`).
 
 ```aulua

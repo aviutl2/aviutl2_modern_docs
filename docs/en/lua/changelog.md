@@ -6,6 +6,10 @@ lang: en
 
 # Changelog
 
+## 2.1.20 <Badge text='2026/11/28' />
+
+- Changed the `fixed` option of `--colorlist` to fix the number of colors to the maximum number.
+
 ## 2.1.19a <Badge text='2026/11/22' />
 
 - Added support for specifying color list items as numeric values in `obj.effect()`.
