@@ -6,6 +6,16 @@ lang: en
 
 # Changelog
 
+## v2.1.21 <Badge text='2026/12/6' />
+
+- Fixed incorrect value calculations when adding or linking intermediate points in Linear Movement (Time Control) without a coordinate group.
+- Added an option in Layer Edit to also lock object preview editing when a layer is locked.
+- Made it possible to select objects on locked layers by right-clicking them in Layer Edit.
+- Added snapping to reference coordinates when moving anchors in Mesh Distortion.
+- Changed font selection dropdowns to display each entry in its corresponding font.
+- Added an option in Screen Settings to choose how dropdown lists are displayed.
+- Improved how color settings are handled.
+
 ## v2.1.20 <Badge text='2026/11/28' />
 
 - Fixed audio output settings sometimes changing when opening the File Output dialog.

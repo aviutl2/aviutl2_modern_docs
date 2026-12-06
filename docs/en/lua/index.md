@@ -76,12 +76,17 @@ if speed then ...
 
 ### Define a Color Setting Item
 
-Specifying something like `--color@variable name:item name,default value` at the beginning of a script file enables a color setting item.
-Specifying `nil` as the default value makes transparent color selectable.
+Specifying something like `--color@variable name:item name,default value,options` at the beginning of a script file enables a color setting item. The options argument can be omitted.
 ※ The legacy script file format `--color:default value` can also be used. ※ For compatibility
+If you omit the options argument and specify `nil` as the default value, the color can be left unspecified.
+The following options can be listed, separated by `"|"`.
+
+- `undefined`: Allow an unspecified color. An unspecified color is undefined (`nil`).
+- `alpha`: Use alpha values. Colors include an alpha value (`0x00000000`–`0xffffffff`).
 
 ```aulua
 --color@col:Figure Color,0xffffff
+--color@col2:Base Color,0xffffffff,alpha|undefined
 obj.load("figure", "四角形", col, 100)
 ```
 
@@ -1176,6 +1181,8 @@ Changing the call order or number of calls may prevent correct reflection.
   - `"screen"`: Controls anchor points with screen coordinates. ※ The default is object coordinates.
     ※ When used with camera control + shadow, the shadow area may shift slightly in the preview.
   - `"small"`: Displays small anchor points.
+  - `"snap"`: Snaps anchor points to the coordinates of anchors marked with `"target"` while they are being moved.
+  - `"target"`: Makes the anchor coordinates a snap target.
   - `{coordinate table}`: If the number of coordinates specified by `name` is incorrect, sets anchors using the specified coordinate table.
     ※ Items defined by `name` are updated when an anchor is moved.
 - Return value: Number of anchor points obtained

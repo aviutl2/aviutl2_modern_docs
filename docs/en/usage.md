@@ -367,6 +367,8 @@ High-DPI display settings and the preference for a high-performance GPU can be c
 ※ In high-DPI environments, enlarged size display may be difficult to see.  
 ※ If a high-performance GPU is not preferred, the system default GPU is used.
 
+You can also change how dropdown lists are displayed for list selection items.
+
 ## Language Settings
 
 The language can be changed from <EnUiText scope="Menu" text="設定" /> -> <EnUiText scope="Menu" text="言語の設定" /> in the window menu.  

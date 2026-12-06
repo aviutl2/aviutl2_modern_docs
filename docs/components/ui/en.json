@@ -235,7 +235,9 @@
     "変換": "Convert",
     "ホイールクリックで右クリック操作": "Wheel Click To Right Click",
     "Alt+左クリックで右クリック操作": "Alt+Left Click To Rght Click",
-    "シーンチェンジ": "Scene Change"
+    "シーンチェンジ": "Scene Change",
+    "Windows標準コントロールを優先": "Prioritize Standard Windows Controls",
+    "デフォルト": "Default"
   },
   "Effect": {
     "動画ファイル": "Video File",
@@ -1336,7 +1338,8 @@
     "フォント": "Font",
     "絵文字": "Emoji",
     "レイヤーを複製": "Duplicate Layer",
-    "現在のレイヤーを複製": "Duplicate Cursor Layer"
+    "現在のレイヤーを複製": "Duplicate Cursor Layer",
+    "レイヤーのロック時にオブジェクトのプレビュー編集もロック": "Disable Preview Edit When Layer Locked"
   },
   "Message": {
     "ファイル出力中": "Exporting File",

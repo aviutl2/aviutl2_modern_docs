@@ -6,6 +6,14 @@ lang: en
 
 # Changelog
 
+## 2.1.21 <Badge text='2026/12/6' />
+
+- Added `"snap"` and `"target"` options to `obj.setanchor()`.
+- Added an options argument to `--color`.
+
+> [!NOTE]
+> The official changelog says `--colorlist`, but the options argument was added to `--color`.
+
 ## 2.1.20 <Badge text='2026/11/28' />
 
 - Changed the `fixed` option of `--colorlist` to fix the number of colors to the maximum number.
