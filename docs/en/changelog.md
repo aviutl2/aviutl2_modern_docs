@@ -6,6 +6,10 @@ lang: en
 
 # Changelog
 
+## v2.1.21a <Badge text='2026/12/6' />
+
+- Fixed object selection from the Layer Edit menu.
+
 ## v2.1.21 <Badge text='2026/12/6' />
 
 - Fixed incorrect value calculations when adding or linking intermediate points in Linear Movement (Time Control) without a coordinate group.
