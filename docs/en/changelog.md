@@ -6,6 +6,16 @@ lang: en
 
 # Changelog
 
+## v2.1.22 <Badge text='2026/12/12' />
+
+- Fixed color settings not applying to multiple selected objects at once.
+- Fixed cases where unspecified colors were not handled correctly in Gradient and Gradient Map.
+- Adjusted how model files (`.obj`) are loaded when some information is omitted.
+- Updated font dropdowns to better reflect how the fonts actually render.
+- Added Font Menu settings for sample text and how font dropdowns are displayed.
+- Made the search field appear when typing while a dropdown list is open.
+- Holding <kbd>Alt</kbd> while dragging now disables snapping.
+
 ## v2.1.21a <Badge text='2026/12/6' />
 
 - Fixed object selection from the Layer Edit menu.

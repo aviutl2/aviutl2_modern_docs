@@ -312,7 +312,7 @@ Various operations are available from the right-click menu.
 ## Font Menu
 
 The display order, hierarchy, and visibility of the font selection menu can be changed from <EnUiText scope="Menu" text="設定" /> -> <EnUiText scope="Menu" text="フォントメニューの設定" /> in the window menu.
-※ You can choose whether to apply these settings to the font dropdown list as well.
+You can choose separately whether the font dropdown follows the menu order and whether it hides the same fonts. You can also change the sample text and how the dropdown is displayed.
 
 Drag the target item field with the mouse to change the display order.  
 Click the target label field to select or edit the display hierarchy name.  
