@@ -241,7 +241,12 @@
     "フォントのサンプル文字": "Font Sample Text",
     "フォントのドロップダウンリストに非表示を適用する": "Apply Hidden To Font Drop Down List",
     "フォントのドロップダウンリストに表示順を適用する": "Apply Order To Font Drop Down List",
-    "サンプル": "Sample"
+    "サンプル": "Sample",
+    "オブジェクト追加メニュー表示": "Display Object Menu",
+    "プリセット適用メニュー表示": "Display Preset Menu",
+    "標準メニュー形式": "Standard Menu",
+    "ツリービュー形式": "Tree View",
+    "右クリックメニュー以外のみツリービュー形式": "Tree View Only Outside The Right Click Menu"
   },
   "Effect": {
     "動画ファイル": "Video File",
@@ -1343,7 +1348,8 @@
     "絵文字": "Emoji",
     "レイヤーを複製": "Duplicate Layer",
     "現在のレイヤーを複製": "Duplicate Cursor Layer",
-    "レイヤーのロック時にオブジェクトのプレビュー編集もロック": "Disable Preview Edit When Layer Locked"
+    "レイヤーのロック時にオブジェクトのプレビュー編集もロック": "Disable Preview Edit When Layer Locked",
+    "プリセットを作成": "Create Preset"
   },
   "Message": {
     "ファイル出力中": "Exporting File",

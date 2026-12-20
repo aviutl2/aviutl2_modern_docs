@@ -96,6 +96,7 @@ Displays a preview of the currently displayed frame.
 The control bar at the bottom can change the displayed frame, play the preview, and perform other operations.
 
 Previewed objects can be moved by dragging with the mouse.
+※ Hold <kbd>Alt</kbd> while dragging to disable snapping.
 Scale anchors at the object's vertices can change the scale by dragging with the mouse.
 The center coordinates can be moved by <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+dragging the object itself.
 The scale can also be changed by <kbd>Alt</kbd>+dragging the object itself.

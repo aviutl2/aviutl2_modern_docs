@@ -6,6 +6,17 @@ lang: en
 
 # Changelog
 
+## v2.1.23 <Badge text='2026/12/20' />
+
+- Fixed an issue where pressing <kbd>Enter</kbd> or <kbd>Esc</kbd> while editing a field in a list view would close or cancel the dialog.
+- Fixed missing scrollbars in dialog lists with many options.
+- Fixed cases where screen-based anchors for plugins and scripts appeared in the wrong position.
+- Fixed a possible crash when uninstalling a package file if the target folder had already been deleted.
+- Fixed the lock icon in Layer Edit not displaying at a fixed size.
+- Added keyboard controls for navigating dropdown lists and confirming selections.
+- Added Create Preset to the right-click menu in Object Settings.
+- Added options in Display settings to choose how the Add Object and Apply Preset menus are displayed.
+
 ## v2.1.22 <Badge text='2026/12/12' />
 
 - Fixed color settings not applying to multiple selected objects at once.
