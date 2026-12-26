@@ -6,6 +6,18 @@ lang: en
 
 # Changelog
 
+## v2.1.24 <Badge text='2026/12/26' />
+
+- Fixed object length adjustment when a media object's playback position or playback speed is set to No Movement.
+- Adjusted the playback range when changing a media object's playback position from No Movement to Playback Range.
+- Fixed an issue where selecting a label item in the tree view could fail to display the correct item entries.
+- Added keyboard navigation to move between label items and item entries in the tree view.
+- Changed the tree view search box to search both item names and label names.
+- Changed search boxes such as the tree view search box to use AND search when text is separated by spaces.
+- Added support for specifying multiple label names in the label field of the Add Object menu.
+- Added and fixed keyboard shortcuts in text editing fields to delete to the beginning or end of a line.
+- Added keyboard shortcuts in text editing fields for word-by-word movement and deletion.
+
 ## v2.1.23 <Badge text='2026/12/20' />
 
 - Fixed an issue where pressing <kbd>Enter</kbd> or <kbd>Esc</kbd> while editing a field in a list view would close or cancel the dialog.

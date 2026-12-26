@@ -253,6 +253,10 @@ The list icon at the top can load and create presets.
 Edits the text of the selected object.  
 Editing is available when the object contains text items.
 
+Standard text editing keyboard shortcuts are available (<kbd>Ctrl</kbd>+<kbd>C</kbd>, <kbd>Ctrl</kbd>+<kbd>V</kbd>, <kbd>Ctrl</kbd>+<kbd>X</kbd>, <kbd>Ctrl</kbd>+<kbd>A</kbd>, <kbd>Home</kbd>, <kbd>End</kbd>, etc.).  
+※ Use <kbd>Ctrl</kbd>+<kbd>cursor keys</kbd> (Left/Right) to move word by word, and <kbd>Ctrl</kbd>+<kbd>Backspace</kbd> or <kbd>Ctrl</kbd>+<kbd>Delete</kbd> to delete word by word.  
+※ Use <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Backspace</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Delete</kbd> to delete to the beginning or end of the line.
+
 In text editing, <kbd>Ctrl</kbd>+<kbd>Space</kbd> can use input assistance.  
 ※ Input assistance is also available from the right-click menu.  
 In the font-name control character section, candidates for configured fonts are displayed.  
@@ -279,8 +283,10 @@ Click the target shortcut key field, then press a key to change it.
 The display order, hierarchy, and visibility of the object add menu can be changed from <EnUiText scope="Menu" text="設定" /> -> <EnUiText scope="Menu" text="オブジェクト追加メニューの設定" /> in the window menu.
 
 Drag the target item field with the mouse to change the display order.  
-Click the target label field to select or edit the display hierarchy name.  
-Specify text separated by `\` in the label name to create multiple hierarchy levels.
+Click the target label field to edit the label name used to categorize the target item.  
+Specify text separated by `\` in the label name to display it as a hierarchy.  
+You can set multiple labels by specifying label names separated by `,`.  
+※ Only the first label is displayed as a label item; the second and subsequent labels are used for searching in the tree view.
 Various operations are available from the right-click menu.
 
 ## Trackbar Move Menu
@@ -288,8 +294,8 @@ Various operations are available from the right-click menu.
 The display order, hierarchy, and visibility of the trackbar movement method menu can be changed from <EnUiText scope="Menu" text="設定" /> -> <EnUiText scope="Menu" text="トラックバー移動メニューの設定" /> in the window menu.
 
 Drag the target item field with the mouse to change the display order.  
-Click the target label field to select or edit the display hierarchy name.  
-Specify text separated by `\` in the label name to create multiple hierarchy levels.
+Click the target label field to edit the label name used to categorize the target item.  
+Specify text separated by `\` in the label name to display it as a hierarchy.
 Various operations are available from the right-click menu.
 
 ## Time Control Preset Menu
@@ -297,8 +303,8 @@ Various operations are available from the right-click menu.
 The display order, hierarchy, and visibility of the time control preset list menu can be changed from <EnUiText scope="Menu" text="設定" /> -> <EnUiText scope="Menu" text="時間制御メニューの設定" /> in the window menu.
 
 Drag the target item field with the mouse to change the display order.  
-Click the target label field to select or edit the display hierarchy name.  
-Specify text separated by `\` in the label name to create multiple hierarchy levels.
+Click the target label field to edit the label name used to categorize the target item.  
+Specify text separated by `\` in the label name to display it as a hierarchy.
 Various operations are available from the right-click menu.
 
 ## Preset Color Menu
@@ -306,8 +312,8 @@ Various operations are available from the right-click menu.
 The display order, hierarchy, and visibility of the preset color menu can be changed from <EnUiText scope="Menu" text="設定" /> -> <EnUiText scope="Menu" text="プリセット色メニューの設定" /> in the window menu.
 
 Drag the target item field with the mouse to change the display order.  
-Click the target label field to select or edit the display hierarchy name.  
-Specify text separated by `\` in the label name to create multiple hierarchy levels.
+Click the target label field to edit the label name used to categorize the target item.  
+Specify text separated by `\` in the label name to display it as a hierarchy.
 Various operations are available from the right-click menu.
 
 ## Font Menu
@@ -316,8 +322,8 @@ The display order, hierarchy, and visibility of the font selection menu can be c
 You can choose separately whether the font dropdown follows the menu order and whether it hides the same fonts. You can also change the sample text and how the dropdown is displayed.
 
 Drag the target item field with the mouse to change the display order.  
-Click the target label field to select or edit the display hierarchy name.  
-Specify text separated by `\` in the label name to create multiple hierarchy levels.
+Click the target label field to edit the label name used to categorize the target item.  
+Specify text separated by `\` in the label name to display it as a hierarchy.
 Various operations are available from the right-click menu.
 
 ## Input Plugin Settings
